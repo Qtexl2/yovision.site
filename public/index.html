@@ -64,6 +64,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
 <style>
+  [hidden] { display: none !important; }
   /* Layout: one calm reading column, white paper, a single green accent.
      Offers are cards you can click; details open on demand. */
   :root {
@@ -277,7 +278,7 @@
     <a class="logo" href="#top">yo<span>vision</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
     <nav class="nav" id="nav">
-      <a class="link" href="#products">Products</a>
+      <a class="link" href="#products" hidden>Products</a>
       <a class="link" href="#partnership">Partnership</a>
       <a class="link" href="#audit">Audit</a>
       <a class="link" href="#faq">FAQ</a>
@@ -312,7 +313,8 @@
     </a>
   </div>
 
-  <section class="tint" id="products">
+  <!-- Hidden until the products are written up: remove "hidden" here and on the nav link. -->
+  <section class="tint" id="products" hidden>
     <div class="wrap">
       <div class="head reveal">
         <p class="eyebrow">Products</p>
