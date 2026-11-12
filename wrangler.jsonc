@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers, static assets only: no code runs, files in ./public are served as is.
+  "name": "yovision-site",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
