@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Keep the technical *.pages.dev address out of search results; only yovision.ai is indexed.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

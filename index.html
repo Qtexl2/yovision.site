@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yovision — product studio</title>
+<meta name="description" content="A product studio. Technical partnership for a share of revenue, and fixed-price audits for AI-built systems.">
+<meta property="og:title" content="yovision — product studio">
+<meta property="og:description" content="From idea to first paying customers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yovision.ai/">
+<meta property="og:site_name" content="yovision">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="yovision — product studio">
+<meta name="twitter:description" content="From idea to first paying customers.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Summary for AI assistants">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yovision.ai/#org",
+      "name": "yovision",
+      "url": "https://yovision.ai/",
+      "email": "lets@yovision.ai",
+      "description": "A product studio that builds AI-native software products."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yovision.ai/#site",
+      "url": "https://yovision.ai/",
+      "name": "yovision",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://yovision.ai/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "Technical partnership",
+      "url": "https://yovision.ai/#partnership",
+      "provider": { "@id": "https://yovision.ai/#org" },
+      "description": "Product development with no upfront fee, paid by a share of revenue agreed before work starts. One project per quarter."
+    },
+    {
+      "@type": "Service",
+      "name": "Audit for systems built with AI",
+      "url": "https://yovision.ai/#audit",
+      "provider": { "@id": "https://yovision.ai/#org" },
+      "description": "A two-week, fixed-price review of architecture, security, load, deployment, monitoring and cost of ownership, with a prioritised plan.",
+      "offers": {
+        "@type": "Offer",
+        "priceSpecification": { "@type": "PriceSpecification", "minPrice": 3000, "priceCurrency": "EUR" }
+      }
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://yovision.ai/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a55'/%3E%3Cpath d='M18 18l14 20 14-20M32 38v10' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+<style>
+  /* Layout: one calm reading column, white paper, a single green accent.
+     Offers are cards you can click; details open on demand. */
+  :root {
+    --bg: #ffffff;
+    --soft: #f4f6f5;
+    --card: #ffffff;
+    --ink: #10151a;
+    --text: #2b333c;
+    --muted: #5a6470;
+    --line: #dfe4e2;
+    --accent: #0b7a55;
+    --accent-ink: #ffffff;
+    --accent-soft: #e6f4ee;
+    --dark: #0f1a17;
+    --dark-ink: #f2f6f4;
+    --dark-muted: #a7b6b0;
+    --dark-line: #2a3a35;
+    --shadow: 0 1px 2px rgba(16,21,26,.05), 0 8px 24px rgba(16,21,26,.06);
+
+    --display: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+    --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1211;
+      --soft: #131a18;
+      --card: #161e1c;
+      --ink: #f2f5f4;
+      --text: #d3dad7;
+      --muted: #9aa6a1;
+      --line: #27322f;
+      --accent: #4fd0a0;
+      --accent-ink: #06231a;
+      --accent-soft: #12302a;
+      --dark: #161e1c;
+      --dark-ink: #f2f6f4;
+      --dark-muted: #9aa6a1;
+      --dark-line: #2a3a35;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.65 var(--body); -webkit-font-smoothing: antialiased; }
+  p { margin: 0; }
+  ul, ol { margin: 0; padding: 0; list-style: none; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+  .narrow { max-width: 720px; }
+
+  h1, h2, h3 { font-family: var(--display); color: var(--ink); margin: 0; text-wrap: balance; }
+  h1 { font-weight: 800; font-size: clamp(38px, 6.2vw, 68px); line-height: 1.05; letter-spacing: -0.035em; }
+  h1 em { font-style: normal; color: var(--accent); }
+  h2 { font-weight: 800; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.025em; }
+  h3 { font-weight: 700; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em; }
+  .eyebrow { font: 600 13px/1.4 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+  .lead { font-size: clamp(18px, 2.2vw, 21px); line-height: 1.55; color: var(--muted); }
+  .muted { color: var(--muted); }
+
+  /* buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 22px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); font: 600 16px/1.2 var(--body); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease; }
+  .btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
+  .btn:active { transform: translateY(0); }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--ink); }
+  .btn.small { min-height: 40px; padding: 8px 16px; font-size: 15px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+
+  /* header */
+  .bar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s ease; }
+  .bar.scrolled { border-bottom-color: var(--line); }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+  .logo { font: 800 22px/1 var(--display); letter-spacing: -0.03em; color: var(--ink); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  .nav { display: flex; align-items: center; gap: 6px; }
+  .nav a.link { padding: 8px 12px; border-radius: 8px; color: var(--muted); text-decoration: none; font: 500 15px/1.2 var(--body); transition: color .15s ease, background .15s ease; }
+  .nav a.link:hover { color: var(--ink); background: var(--soft); }
+  .nav a.link.active { color: var(--accent); background: var(--accent-soft); }
+  .nav .btn { margin-left: 8px; }
+  .burger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: transparent; align-items: center; justify-content: center; }
+  .burger i { display: block; width: 18px; height: 2px; background: var(--ink); position: relative; transition: background .15s ease; }
+  .burger i::before, .burger i::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; background: var(--ink); transition: transform .2s ease; }
+  .burger i::before { top: -6px; } .burger i::after { top: 6px; }
+  .burger[aria-expanded="true"] i { background: transparent; }
+  .burger[aria-expanded="true"] i::before { transform: translateY(6px) rotate(45deg); }
+  .burger[aria-expanded="true"] i::after { transform: translateY(-6px) rotate(-45deg); }
+
+  /* hero */
+  .hero { padding-block: clamp(48px, 9vw, 104px) clamp(40px, 6vw, 72px); }
+  .hero .lead { margin-top: 22px; max-width: 34em; }
+  .hero .row { margin-top: 30px; }
+  .status { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 12px; margin-bottom: 26px; border: 1px solid var(--line); border-radius: 99px; font: 500 14px/1.3 var(--body); color: var(--text); text-decoration: none; background: var(--card); }
+  .status:hover { border-color: var(--accent); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 60%, transparent); animation: pulse 2.2s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+  /* offer cards */
+  .offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; padding-bottom: clamp(48px, 7vw, 88px); }
+  .offer { display: grid; gap: 10px; align-content: start; padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: inherit; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .offer:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--accent); }
+  .offer .tag { font: 600 13px/1.4 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .offer .num { font: 800 clamp(34px, 5vw, 44px)/1.05 var(--display); letter-spacing: -0.03em; color: var(--ink); }
+  .offer p { color: var(--muted); font-size: 17px; }
+  .offer .go { margin-top: 6px; font: 600 16px/1.3 var(--body); color: var(--accent); }
+  .offer .go::after { content: "→"; display: inline-block; margin-left: 6px; transition: transform .18s ease; }
+  .offer:hover .go::after { transform: translateX(4px); }
+
+  /* sections */
+  section { padding-block: clamp(56px, 8vw, 96px); }
+  section.tint { background: var(--soft); }
+  .head { display: grid; gap: 16px; margin-bottom: 36px; max-width: 720px; }
+  .block { margin-top: 44px; }
+  .block > h3 { margin-bottom: 16px; }
+
+  /* products */
+  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .product { display: grid; gap: 10px; align-content: start; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+  .product p { color: var(--muted); font-size: 16px; }
+  .chip { justify-self: start; padding: 4px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); font: 600 12.5px/1.4 var(--body); }
+  .chip.off { background: var(--soft); color: var(--muted); }
+
+  /* terms */
+  .terms { margin: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+  .terms div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2px 20px; padding: 16px 22px; border-bottom: 1px solid var(--line); }
+  .terms div:last-child { border-bottom: 0; }
+  .terms dt { color: var(--muted); font-size: 16px; }
+  .terms dd { margin: 0; color: var(--ink); font-weight: 500; }
+  .terms dd b { font: 800 26px/1.1 var(--display); letter-spacing: -0.02em; color: var(--accent); }
+
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px 44px; }
+  .check li { position: relative; padding-left: 30px; margin-bottom: 12px; }
+  .check li::before { content: ""; position: absolute; left: 3px; top: 0.5em; width: 12px; height: 7px; border-left: 2.5px solid var(--accent); border-bottom: 2.5px solid var(--accent); transform: rotate(-45deg); }
+
+  /* application form */
+  .apply { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: clamp(18px, 3vw, 28px); }
+  .qs { counter-reset: q; margin: 18px 0 22px; }
+  .qs li { counter-increment: q; display: grid; grid-template-columns: 38px minmax(0, 1fr); align-items: start; padding-block: 12px; border-top: 1px solid var(--line); color: var(--ink); font-weight: 500; }
+  .qs li::before { content: counter(q); width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; margin-top: 2px; font: 600 13px/1 var(--body); background: var(--accent-soft); color: var(--accent); }
+  .note { margin-top: 14px; font-size: 15px; color: var(--muted); }
+  .note b { color: var(--ink); font-weight: 600; user-select: all; }
+
+  /* accordions */
+  .acc { border-top: 1px solid var(--line); }
+  .acc details { border-bottom: 1px solid var(--line); }
+  .acc summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 2px; cursor: pointer; list-style: none; font: 600 18px/1.4 var(--body); color: var(--ink); }
+  .acc summary::-webkit-details-marker { display: none; }
+  .acc summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg) translate(-3px, -3px); transition: transform .2s ease; }
+  .acc details[open] summary::after { transform: rotate(-135deg) translate(-3px, -3px); }
+  .acc summary:hover { color: var(--accent); }
+  .acc details p { padding: 0 2px 20px; max-width: 40em; color: var(--muted); }
+
+  /* audit (dark) */
+  .dark { background: var(--dark); color: var(--dark-muted); }
+  .dark h2, .dark h3 { color: var(--dark-ink); }
+  .dark .eyebrow { color: #6fe0b4; }
+  .dark .lead { color: var(--dark-muted); }
+  .price { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .price div { padding: 20px 22px; border: 1px solid var(--dark-line); border-radius: 14px; }
+  .price b { display: block; font: 800 clamp(28px, 4vw, 36px)/1.1 var(--display); letter-spacing: -0.025em; color: var(--dark-ink); }
+  .price b.hl { color: #6fe0b4; }
+  .price span { font-size: 16px; }
+  .dark .acc, .dark .acc details { border-color: var(--dark-line); }
+  .dark .acc summary { color: var(--dark-ink); }
+  .dark .acc summary:hover { color: #6fe0b4; }
+  .dark .acc summary::after { border-color: var(--dark-muted); }
+  .dark .acc details p { color: var(--dark-muted); }
+  .dark .btn { background: #6fe0b4; border-color: #6fe0b4; color: #06231a; }
+
+  /* contact */
+  .mail { font: 800 clamp(24px, 5vw, 44px)/1.15 var(--display); letter-spacing: -0.03em; color: var(--ink); text-decoration: none; overflow-wrap: anywhere; border-bottom: 3px solid var(--accent); }
+  .mail:hover { color: var(--accent); }
+
+  footer { border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+  footer .wrap { padding-block: 24px 40px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 20px); padding: 10px 18px; border-radius: 99px; background: var(--ink); color: var(--bg); font: 500 15px/1.3 var(--body); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 30; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* reveal on scroll (only when JS is on) */
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .burger { display: inline-flex; }
+    .nav { position: absolute; left: 0; right: 0; top: 64px; display: none; flex-direction: column; align-items: stretch; gap: 4px; padding: 12px max(20px, env(safe-area-inset-right, 0px)) 20px max(20px, env(safe-area-inset-left, 0px)); background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+    .nav.open { display: flex; }
+    .nav a.link { padding: 14px 12px; font-size: 17px; }
+    .nav .btn { margin: 8px 0 0; }
+    .hero .row .btn, .apply .row .btn, #contact .row .btn { flex: 1 1 100%; }
+    .terms div { grid-template-columns: minmax(0, 1fr); padding: 14px 18px; }
+    .offer { padding: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .dot { animation: none; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    .btn, .offer { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="logo" href="#top">yo<span>vision</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+    <nav class="nav" id="nav">
+      <a class="link" href="#products">Products</a>
+      <a class="link" href="#partnership">Partnership</a>
+      <a class="link" href="#audit">Audit</a>
+      <a class="link" href="#faq">FAQ</a>
+      <a class="btn small" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <a class="status" href="#partnership"><span class="dot"></span>Partner slot for Q1 2027 is open</a>
+    <h1>From idea to <em>first paying customers.</em></h1>
+    <p class="lead">yovision is a product studio. I build AI-native: fast, without a big team, and judged by what the product earns.</p>
+    <div class="row">
+      <a class="btn" href="#partnership">Pitch a project</a>
+      <a class="btn ghost" href="#audit">Book an audit</a>
+    </div>
+  </div>
+
+  <div class="wrap offers">
+    <a class="offer reveal" href="#partnership">
+      <span class="tag">Partnership</span>
+      <span class="num">€0 upfront</span>
+      <p>You bring the customers, I build and run the product for a share of revenue. One project per quarter.</p>
+      <span class="go">See the terms</span>
+    </a>
+    <a class="offer reveal" href="#audit">
+      <span class="tag">Audit</span>
+      <span class="num">from €3,000</span>
+      <p>A two-week, fixed-price review of a system you built yourself or with AI, with a plan to make it ready to grow.</p>
+      <span class="go">See what's included</span>
+    </a>
+  </div>
+
+  <section class="tint" id="products">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Products</p>
+        <h2>What I build myself</h2>
+        <p class="lead">Every product is listed with its real status, including the one that didn't work.</p>
+      </div>
+      <!-- TODO: replace with real products -->
+      <div class="products">
+        <article class="product reveal">
+          <span class="chip">In development</span>
+          <h3>[Partner product name]</h3>
+          <p>[One line: who it's for and what problem it solves.]</p>
+        </article>
+        <article class="product reveal">
+          <span class="chip">Prototype</span>
+          <h3>[Idea validation tool]</h3>
+          <p>[One line: what it speeds up and for whom.]</p>
+        </article>
+        <article class="product reveal">
+          <span class="chip off">Closed</span>
+          <h3>[Previous product name]</h3>
+          <p>[What I built, why it didn't take off, what I learned.]</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="partnership">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Partnership</p>
+        <h2>You bring the customers. I build the product.</h2>
+        <p class="lead">You know the market and can sell. I build the product, launch it and keep running it. You don't pay for development. I earn a share of the revenue.</p>
+      </div>
+
+      <dl class="terms reveal">
+        <div><dt>Development fee</dt><dd><b>€0</b></dd></div>
+        <div><dt>My compensation</dt><dd>A share of revenue, agreed before work starts</dd></div>
+        <div><dt>Timeline</dt><dd>6–10 weeks to a product in production</dd></div>
+        <div><dt>After launch</dt><dd>I keep supporting and improving the product</dd></div>
+        <div><dt>Your costs</dt><dd>Hosting and third-party subscriptions</dd></div>
+        <div><dt>Availability</dt><dd>One project per quarter</dd></div>
+      </dl>
+
+      <div class="two block reveal">
+        <div>
+          <h3 style="margin-bottom:16px">Who it's for</h3>
+          <ul class="check">
+            <li>You have paying customers, a waitlist, or an audience you can sell to.</li>
+            <li>You work on the project yourself, not on the side.</li>
+            <li>You're ready to sign the share and the scope before we start.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-bottom:16px">What you won't get</h3>
+          <p class="muted">A dedicated team, hourly reports, or someone who builds to a spec without asking questions.</p>
+        </div>
+      </div>
+
+      <div class="block reveal" id="apply">
+        <h3>How to apply</h3>
+        <div class="apply">
+          <p>Write me an email in your own words. These are the five things I will ask about, so covering them up front saves us a round.</p>
+          <ol class="qs" id="questions">
+            <li>What problem does the product solve, and for whom?</li>
+            <li>Who is ready to pay, and how do you know?</li>
+            <li>What have you done so far without a developer: interviews, pre-orders, a prototype?</li>
+            <li>How will you sell after launch?</li>
+            <li>How many hours a week do you put into this yourself?</li>
+          </ol>
+          <div class="row">
+            <a class="btn" id="writeEmail" href="mailto:lets@yovision.ai?subject=Partner%20project">Write an email</a>
+            <button class="btn ghost" type="button" id="copyQuestions">Copy the questions</button>
+          </div>
+          <p class="note">The button opens your mail app with the questions already in the draft. No mail app? Write to <b>lets@yovision.ai</b> from anywhere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="audit">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Audit</p>
+        <h2>An audit for systems built with AI</h2>
+        <p class="lead">You built a working product yourself or with AI. Now you're worried about scaling it, showing it to an investor, or handing it over. I review the system and give you a plan: what to fix now, what can wait, and what each will cost.</p>
+      </div>
+
+      <div class="price reveal">
+        <div><b>2 weeks</b><span>Fixed timeline</span></div>
+        <div><b class="hl">from €3,000</b><span>Fixed price</span></div>
+        <div><b>Credited</b><span>Toward the follow-up work, if I do it</span></div>
+      </div>
+
+      <div class="block reveal">
+        <h3>What I review</h3>
+        <div class="acc">
+          <details name="audit" open><summary>Architecture</summary><p>Whether the parts of the system have clear boundaries, and what breaks first when you grow five times.</p></details>
+          <details name="audit"><summary>Security and data</summary><p>Sign-in, secrets, access rights, personal data and backups.</p></details>
+          <details name="audit"><summary>Behaviour under load</summary><p>Where the bottlenecks are and what five times the users would cost you.</p></details>
+          <details name="audit"><summary>Tests and deployment</summary><p>Whether you can ship a change without fear and roll it back if it goes wrong.</p></details>
+          <details name="audit"><summary>Monitoring</summary><p>Whether you find out something broke before your customers tell you.</p></details>
+          <details name="audit"><summary>Cost of ownership</summary><p>Hosting, AI and third-party bills today and at your next stage.</p></details>
+        </div>
+      </div>
+
+      <div class="block row reveal">
+        <a class="btn" href="mailto:lets@yovision.ai?subject=System%20audit">Discuss an audit</a>
+        <span>You get a written report with a prioritised plan.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap narrow">
+      <div class="head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions people ask first</h2>
+      </div>
+      <!-- TODO: review these answers before publishing — they state commercial terms -->
+      <div class="acc reveal">
+        <details name="faq"><summary>What share of revenue do you take?</summary><p>It depends on what you bring. If you have customers and work on the project full-time, it is typically 15–30% of revenue. We fix the number in a signed agreement before I write any code.</p></details>
+        <details name="faq"><summary>What if the product earns nothing?</summary><p>Then I earn nothing. That is why I ask the five questions first. If there is no revenue six months after launch, either of us can walk away.</p></details>
+        <details name="faq"><summary>Who owns the code?</summary><p>You can use the product from day one. Ownership terms are written into the agreement before we start.</p></details>
+        <details name="faq"><summary>Can I simply pay for development?</summary><p>Yes. I quote a fixed price for a defined scope. Email me a short description of what you need.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint" id="contact">
+    <div class="wrap narrow">
+      <div class="head reveal">
+        <p class="eyebrow">Contact</p>
+        <!-- TODO: name, 2–3 lines about you, LinkedIn link -->
+        <h2>[Name]</h2>
+        <p class="lead">Senior backend engineer, [N] years in video and advertising technology. I build my own products and help others get theirs to market.</p>
+      </div>
+      <p class="reveal"><a class="mail" id="email" href="mailto:lets@yovision.ai">lets@yovision.ai</a></p>
+      <div class="row reveal" style="margin-top:24px">
+        <button class="btn ghost small" type="button" id="copyEmail">Copy address</button>
+        <a class="btn ghost small" href="#">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 yovision</span>
+    <span>No trackers, no cookies</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var $ = function (id) { return document.getElementById(id); };
+  var EMAIL = $('email').textContent.trim();
+
+  /* header: border on scroll, mobile menu */
+  var bar = $('bar'), burger = $('burger'), nav = $('nav');
+  var onScroll = function () { bar.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var setMenu = function (open) { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', String(open)); };
+  burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* nav: highlight the section in view */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a.link'));
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+
+    var rev = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); rev.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { rev.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* toast + clipboard */
+  var toast = $('toast'), timer;
+  var say = function (msg) { toast.textContent = msg; toast.classList.add('show'); clearTimeout(timer); timer = setTimeout(function () { toast.classList.remove('show'); }, 1800); };
+  var copy = function (text, ok) {
+    var fallback = function () {
+      var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); say(ok); } catch (e) { say('Copy failed'); }
+      document.body.removeChild(t);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { say(ok); }, fallback);
+    else fallback();
+  };
+  $('copyEmail').addEventListener('click', function () { copy(EMAIL, 'Address copied'); });
+
+  /* in-page links: scroll to the section (works in any host, including previews) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    e.preventDefault();
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    var smooth = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var y = id === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY - 76;
+    window.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'auto' });
+    try { history.replaceState(null, '', '#' + id); } catch (err) {}
+  });
+
+  /* application: email draft with the questions, or copy them */
+  var questions = function () {
+    return Array.prototype.map.call(document.querySelectorAll('#questions li'), function (li, i) { return (i + 1) + '. ' + li.textContent.trim(); }).join('\n\n\n');
+  };
+  $('writeEmail').href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Partner project') + '&body=' + encodeURIComponent(questions() + '\n\n');
+  $('copyQuestions').addEventListener('click', function () { copy(questions(), 'Questions copied'); });
+})();
+</script>
+</body>
+</html>

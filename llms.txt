@@ -1,0 +1,39 @@
+# yovision
+
+> yovision is a product studio that builds AI-native software products. It offers two things: a technical partnership paid by a share of revenue, and a fixed-price audit for systems built with AI.
+
+The full site is a single page: https://yovision.ai/
+
+## Technical partnership
+
+- The founder brings the customers and the market knowledge; yovision builds, launches and keeps running the product.
+- Development fee: €0. Compensation is a share of revenue, agreed in a signed agreement before work starts.
+- Timeline: 6–10 weeks to a product in production.
+- The founder covers hosting and third-party subscriptions.
+- Availability: one project per quarter.
+- Who it is for: founders who already have paying customers, a waitlist or an audience, and who work on the project themselves.
+- Not included: a dedicated team, hourly reports, or building to a spec without questions.
+
+## Audit for systems built with AI
+
+- For teams and founders who built a working product themselves or with AI and want to scale it, show it to an investor or hand it over.
+- Two weeks, fixed price from €3,000. The fee is credited toward follow-up work if yovision does it.
+- Covers architecture, security and data, behaviour under load, tests and deployment, monitoring, and cost of ownership.
+- Result: a written report with a prioritised plan.
+
+## How to apply
+
+Email lets@yovision.ai and cover five questions:
+
+1. What problem does the product solve, and for whom?
+2. Who is ready to pay, and how do you know?
+3. What have you done so far without a developer: interviews, pre-orders, a prototype?
+4. How will you sell after launch?
+5. How many hours a week do you put into this yourself?
+
+## Links
+
+- [Home page](https://yovision.ai/): offers, terms, FAQ and contact
+- [Partnership terms](https://yovision.ai/#partnership)
+- [Audit scope](https://yovision.ai/#audit)
+- [FAQ](https://yovision.ai/#faq)
