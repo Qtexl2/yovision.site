@@ -1,6 +1,6 @@
 # yovision
 
-> yovision is a product studio that builds AI-native software products. It offers two things: a technical partnership paid by a share of revenue, and a fixed-price audit for systems built with AI.
+> yovision is a product studio that ships its own products, with AI-native speed and senior engineering standards. It offers two things: a technical partnership paid by a share of revenue, and a fixed-price audit for systems built with AI.
 
 The full site is a single page: https://yovision.ai/
 
@@ -11,7 +11,7 @@ The full site is a single page: https://yovision.ai/
 - Timeline: 6–10 weeks to a product in production.
 - The founder covers hosting and third-party subscriptions.
 - Availability: one project per quarter.
-- Who it is for: founders who already have paying customers, a waitlist or an audience, and who work on the project themselves.
+- Who it is for: founders who already have paying customers, a waitlist or an audience, and who stay hands-on with customers and sales, even if it is not their full-time job yet.
 - Not included: a dedicated team, hourly reports, or building to a spec without questions.
 
 ## Audit for systems built with AI
