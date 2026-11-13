@@ -4,6 +4,11 @@
 
 The full site is a single page: https://yovision.ai/
 
+## Products
+
+- A platform for content creators (in development): no name yet, details will follow.
+- ClipsCrafter (stopped, 2025–2026): a web app for templated YouTube Shorts. In phase one AI wrote the content (the text) and the app assembled the video. Phase two, where AI would generate the video itself, never started: YouTube changed its monetisation policy, earning on templated content became much harder, and too few subscriptions were sold after phase one. Phase one did not take off, so phase two was not built.
+
 ## Technical partnership
 
 - The founder brings the customers and the market knowledge; yovision builds, launches and keeps running the product.
@@ -34,6 +39,7 @@ Email lets@yovision.ai and cover five questions:
 ## Links
 
 - [Home page](https://yovision.ai/): offers, terms, FAQ and contact
+- [Products](https://yovision.ai/#products)
 - [Partnership terms](https://yovision.ai/#partnership)
 - [Audit scope](https://yovision.ai/#audit)
 - [FAQ](https://yovision.ai/#faq)
