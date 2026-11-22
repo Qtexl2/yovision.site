@@ -33,13 +33,26 @@ Where these signals live, and what to keep in sync when the offer changes:
 
 - Cloudflare dashboard → Analytics counts every request, bots included: most of it is
   vulnerability scanners (`/.env`, `.php`). Do not read it as visitors.
-- Cloudflare Web Analytics (cookieless) is enabled with automatic setup, but the beacon
-  was not injected into pages served by the Worker as of 2026-11-22.
-  TODO: add the beacon `<script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-  data-cf-beacon='{"token": "..."}'></script>` before `</body>` in `index.html` and
-  `404.html`, with the token from Web Analytics → yovision.ai → Manage site.
+- Cloudflare Web Analytics (cookieless) counts real visitors. Automatic setup did not inject
+  the beacon into pages served by the Worker, so the snippet is added by hand before
+  `</body>` in `index.html` and `404.html` (token from Web Analytics → yovision.ai →
+  Manage site; the token is public by design). Add it to every new page, `/ru/` included.
+  If a page ever shows the beacon twice, turn automatic setup off in Manage site.
 - AI crawler activity: Cloudflare → AI Crawl Control.
 - Search queries and indexing: Google Search Console (domain property `yovision.ai`).
+
+## Search engine checklist
+
+Done: Google Search Console, domain property verified by DNS TXT (keep that record).
+
+After the Russian version ships, in this order:
+
+1. Google Search Console: submit `sitemap.xml`, URL Inspection → Request indexing for
+   `https://yovision.ai/` and the Russian URL.
+2. Bing Webmaster Tools: Import from Google Search Console, then URL Submission.
+   ChatGPT search and Copilot use the Bing index.
+3. Yandex Webmaster: add the site, verify with a DNS TXT record in Cloudflare,
+   add the sitemap under Индексирование → Файлы Sitemap.
 
 ## Next
 
