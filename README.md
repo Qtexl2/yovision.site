@@ -59,9 +59,14 @@ Where these signals live, and what to keep in sync when the offer changes:
 
 ## Search engine checklist
 
-Done: Google Search Console, domain property verified by DNS TXT (keep that record).
+Done (2026-11-22): Google Search Console (domain property verified by DNS TXT, keep that
+record; sitemap read, 2 pages; indexing requested), Bing Webmaster Tools (imported from
+Google; sitemap submitted by hand, the import did not bring it), Yandex Webmaster (site added).
 
-The Russian version is ready; after it is pushed, in this order:
+Still to do: Yandex sitemap and page recrawl, Bing URL Submission for both pages,
+Cloudflare Crawler Hints (IndexNow for Bing and Yandex on every change).
+
+The full order, for reference:
 
 1. Google Search Console: submit `sitemap.xml`, URL Inspection → Request indexing for
    `https://yovision.ai/` and `https://yovision.ai/ru/`.
