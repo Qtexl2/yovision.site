@@ -24,7 +24,7 @@ The full site is a single page: https://yovision.ai/
 ## AI-generated code to production
 
 - For founders and teams who built a working product themselves or with AI tools and now need it to handle real users, scale, pass an investor's review or be handed over.
-- Two weeks, fixed price from €3,000. The fee is credited toward follow-up work if yovision does the fixes.
+- Two weeks, fixed price from €1,000. The fee is credited toward follow-up work if yovision does the fixes.
 - Covers architecture, security and data, behaviour under load, tests and deployment, monitoring, and cost of ownership.
 - Result: a written report with a prioritised plan (what to fix now, what can wait, what each will cost), and the fixes if the client wants them.
 
