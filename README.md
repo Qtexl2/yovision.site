@@ -4,7 +4,8 @@ Static site for https://yovision.ai, deployed with Cloudflare Workers (static as
 No build step: pushing to `main` on GitHub deploys the `public` folder as is.
 
 - `wrangler.jsonc` — deploy configuration
-- `public/index.html` — the whole site (HTML, CSS and JS in one file)
+- `public/index.html` — the whole site in English (HTML, CSS and JS in one file)
+- `public/ru/index.html` — the same page in Russian, served at `/ru/`
 - `public/404.html` — page for unknown addresses
 - `public/_headers` — response headers applied by Cloudflare
 - `public/_redirects` — redirects (`/favicon.ico` → `/favicon.svg`)
@@ -29,6 +30,21 @@ Where these signals live, and what to keep in sync when the offer changes:
   Prices and terms here must match the page.
 - `sitemap.xml`: bump `<lastmod>` when page content changes.
 
+## Two languages
+
+- English `/` is the default (`x-default`), Russian is `/ru/`. Both pages carry
+  `canonical` to themselves and `hreflang` links to each other; `sitemap.xml` lists both
+  with the same alternates. Keep all three in step when adding a language or a page.
+- The `EN | RU` switch sits in the header next to the menu button, visible on phones
+  without opening the menu. It keeps the section: `/#audit` → `/ru/#audit`, so section
+  ids must stay the same in both languages. No automatic redirect by browser language:
+  search engines must be able to crawl both versions.
+- `ru/index.html` is a full copy of `index.html` with the text translated (CSS and JS are
+  duplicated). A change to layout, styles, scripts, prices or terms must be made in both
+  files. Assets use absolute paths (`/img/...`) in the Russian page.
+- The Russian FAQ and its FAQPage JSON-LD hold the same questions and answers as the
+  English ones, translated.
+
 ## Analytics
 
 - Cloudflare dashboard → Analytics counts every request, bots included: most of it is
@@ -45,10 +61,10 @@ Where these signals live, and what to keep in sync when the offer changes:
 
 Done: Google Search Console, domain property verified by DNS TXT (keep that record).
 
-After the Russian version ships, in this order:
+The Russian version is ready; after it is pushed, in this order:
 
 1. Google Search Console: submit `sitemap.xml`, URL Inspection → Request indexing for
-   `https://yovision.ai/` and the Russian URL.
+   `https://yovision.ai/` and `https://yovision.ai/ru/`.
 2. Bing Webmaster Tools: Import from Google Search Console, then URL Submission.
    ChatGPT search and Copilot use the Bing index.
 3. Yandex Webmaster: add the site, verify with a DNS TXT record in Cloudflare,
@@ -56,7 +72,5 @@ After the Russian version ships, in this order:
 
 ## Next
 
-- Russian version: separate URL (e.g. `/ru/`), `hreflang` links between `en` and `ru`
-  on both pages, both URLs in `sitemap.xml`, Russian section in `llms.txt`.
 - Founder name, short bio and LinkedIn in the Contact section and as a `Person` in JSON-LD
   (see the TODO in `index.html`).

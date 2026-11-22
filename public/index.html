@@ -6,6 +6,9 @@
 <title>MVP development for a fee or revenue share, AI code to production | yovision</title>
 <meta name="description" content="I build MVPs before the idea is proven, for a fixed price or a share of revenue, and take AI-generated code from Cursor, Lovable, Bolt or Replit to production.">
 <link rel="canonical" href="https://yovision.ai/">
+<link rel="alternate" hreflang="en" href="https://yovision.ai/">
+<link rel="alternate" hreflang="ru" href="https://yovision.ai/ru/">
+<link rel="alternate" hreflang="x-default" href="https://yovision.ai/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="MVP development and AI code to production | yovision">
 <meta property="og:description" content="Your MVP built before the idea is proven, for a fixed price or a share of revenue. AI-generated code made production-ready.">
@@ -13,6 +16,7 @@
 <meta property="og:url" content="https://yovision.ai/">
 <meta property="og:site_name" content="yovision">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="MVP development and AI code to production | yovision">
 <meta name="twitter:description" content="Your MVP built before the idea is proven, for a fixed price or a share of revenue. AI-generated code made production-ready.">
@@ -79,7 +83,6 @@
   ]
 }
 </script>
-<link rel="canonical" href="https://yovision.ai/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
@@ -162,6 +165,7 @@
   .bar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s ease; }
   .bar.scrolled { border-bottom-color: var(--line); }
   .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+  .bar .logo { margin-right: auto; }
   .logo { font: 800 22px/1 var(--display); letter-spacing: -0.03em; color: var(--ink); text-decoration: none; }
   .logo span { color: var(--accent); }
   .nav { display: flex; align-items: center; gap: 6px; }
@@ -169,6 +173,12 @@
   .nav a.link:hover { color: var(--ink); background: var(--soft); }
   .nav a.link.active { color: var(--accent); background: var(--accent-soft); }
   .nav .btn { margin-left: 8px; }
+  /* language switch: two quiet text links with a hairline between, the current one in ink */
+  .lang { display: flex; align-items: center; margin-left: 4px; font: 600 13px/1 var(--body); letter-spacing: 0.06em; }
+  .lang a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 8px; border-radius: 6px; color: var(--muted); text-decoration: none; transition: color .15s ease, background .15s ease; }
+  .lang a:hover { color: var(--ink); background: var(--soft); }
+  .lang a[aria-current="true"] { color: var(--ink); pointer-events: none; }
+  .lang i { width: 1px; height: 14px; background: var(--line); }
   .burger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: transparent; align-items: center; justify-content: center; }
   .burger i { display: block; width: 18px; height: 2px; background: var(--ink); position: relative; transition: background .15s ease; }
   .burger i::before, .burger i::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; background: var(--ink); transition: transform .2s ease; }
@@ -297,6 +307,7 @@
   @media (max-width: 760px) {
     body { font-size: 17px; }
     .burger { display: inline-flex; }
+    .bar .wrap { gap: 8px; }
     .nav { position: absolute; left: 0; right: 0; top: 64px; display: none; flex-direction: column; align-items: stretch; gap: 4px; padding: 12px max(20px, env(safe-area-inset-right, 0px)) 20px max(20px, env(safe-area-inset-left, 0px)); background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
     .nav.open { display: flex; }
     .nav a.link { padding: 14px 12px; font-size: 17px; }
@@ -318,7 +329,6 @@
 <header class="bar" id="bar">
   <div class="wrap">
     <a class="logo" href="#top">yo<span>vision</span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
     <nav class="nav" id="nav">
       <a class="link" href="#products">Products</a>
       <a class="link" href="#partnership">MVP</a>
@@ -326,6 +336,10 @@
       <a class="link" href="#faq">FAQ</a>
       <a class="btn small" href="#contact">Get in touch</a>
     </nav>
+    <div class="lang" role="navigation" aria-label="Language">
+      <a href="/" hreflang="en" lang="en" aria-current="true">EN</a><i aria-hidden="true"></i><a href="/ru/" hreflang="ru" lang="ru" data-lang-switch>RU</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
   </div>
 </header>
 
@@ -633,6 +647,11 @@
     var y = id === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY - 76;
     window.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'auto' });
     try { history.replaceState(null, '', '#' + id); } catch (err) {}
+  });
+
+  /* language switch: keep the reader on the same section in the other language */
+  document.querySelectorAll('[data-lang-switch]').forEach(function (a) {
+    a.addEventListener('click', function () { if (location.hash) a.href = a.getAttribute('href').split('#')[0] + location.hash; });
   });
 
   /* application: email draft with the questions, or copy them */
