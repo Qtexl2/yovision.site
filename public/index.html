@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="ru" href="https://yovision.ai/ru/">
 <link rel="alternate" hreflang="x-default" href="https://yovision.ai/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="MVP development and AI code to production | yovision">
 <meta property="og:description" content="Your MVP built before the idea is proven, for a fixed price or a share of revenue. AI-generated code made production-ready.">
 <meta property="og:type" content="website">
@@ -174,6 +175,8 @@
   .bar .logo { margin-right: auto; }
   .logo { font: 800 22px/1 var(--display); letter-spacing: -0.03em; color: var(--ink); text-decoration: none; }
   .logo span { color: var(--accent); }
+  .logo { display: inline-flex; align-items: center; }
+  .logo .mark { flex: none; display: block; margin-right: 10px; }
   .nav { display: flex; align-items: center; gap: 6px; }
   .nav a.link { padding: 8px 12px; border-radius: 8px; color: var(--muted); text-decoration: none; font: 500 15px/1.2 var(--body); transition: color .15s ease, background .15s ease; }
   .nav a.link:hover { color: var(--ink); background: var(--soft); }
@@ -334,7 +337,7 @@
 
 <header class="bar" id="bar">
   <div class="wrap">
-    <a class="logo" href="#top">yo<span>vision</span></a>
+    <a class="logo" href="#top"><svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b7a55"/><g transform="translate(32 32) scale(.8) translate(-32 -32)" stroke-width="1.6" stroke-linejoin="round"><path d="M13.1 8H23.3L31.7 22.4L43.7 8H50.9L40.7 27.8L27.5 35.6Z" fill="#fff" stroke="#fff"/><path d="M27.1 38L37.1 32.8V56H27.1Z" fill="#9fe3c6" stroke="#9fe3c6"/></g></svg>yo<span>vision</span></a>
     <nav class="nav" id="nav">
       <a class="link" href="#products">Products</a>
       <a class="link" href="#partnership">MVP</a>
