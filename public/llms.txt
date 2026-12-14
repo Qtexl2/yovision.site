@@ -30,7 +30,7 @@ The site is one page in two languages: English at https://yovision.ai/ and Russi
 
 ## Products
 
-- A platform for content creators (in development): no name yet, details will follow.
+- Shoom (in development, https://makeshoom.com/): a marketplace for creator campaigns on TikTok, Instagram, YouTube, X and Threads; brands pay per thousand views.
 - ClipsCrafter (stopped, 2025–2026): a web app for templated YouTube Shorts. In phase one AI wrote the content (the text) and the app assembled the video. Phase two, where AI would generate the video itself, never started: YouTube changed its monetisation policy, earning on templated content became much harder, and too few subscriptions were sold after phase one.
 
 ## How to get in touch

@@ -227,6 +227,7 @@
   .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
   .product { display: grid; align-content: start; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
   .shot { position: relative; margin: 0; aspect-ratio: 16 / 10; background: #0f172a; border-bottom: 1px solid var(--line); }
+  .shot picture { display: block; height: 100%; }
   .shot img, .shot svg { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
   .shot figcaption { display: inline-flex; align-items: center; gap: 8px; position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font: 600 12.5px/1.4 var(--body); }
   .shot figcaption .dot { background: var(--accent-ink); }
@@ -389,33 +390,18 @@
       <div class="products">
         <article class="product reveal">
           <figure class="shot">
-            <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract placeholder image">
-              <defs>
-                <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3d2e"/><stop offset="1" stop-color="#0f1a17"/></linearGradient>
-                <radialGradient id="pg1"><stop offset="0" stop-color="#6fe0b4" stop-opacity=".95"/><stop offset="1" stop-color="#6fe0b4" stop-opacity="0"/></radialGradient>
-                <radialGradient id="pg2"><stop offset="0" stop-color="#f2c14e" stop-opacity=".7"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
-              </defs>
-              <rect width="320" height="200" fill="url(#pg)"/>
-              <circle cx="235" cy="60" r="120" fill="url(#pg1)"/>
-              <circle cx="70" cy="185" r="100" fill="url(#pg2)"/>
-              <g fill="none" stroke="#fff" stroke-opacity=".22">
-                <circle cx="160" cy="100" r="38"/><circle cx="160" cy="100" r="66"/><circle cx="160" cy="100" r="96"/>
-              </g>
-              <circle cx="160" cy="100" r="7" fill="#fff"/>
-              <circle cx="207" cy="54" r="4" fill="#fff" fill-opacity=".85"/>
-              <circle cx="98" cy="123" r="4" fill="#fff" fill-opacity=".85"/>
-              <circle cx="236" cy="140" r="3" fill="#fff" fill-opacity=".6"/>
-            </svg>
+            <picture><source srcset="img/shoom.webp" type="image/webp"><img src="img/shoom.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Shoom landing page"></picture>
             <figcaption><span class="dot"></span>In development</figcaption>
           </figure>
           <div class="product-body">
-            <h3>Platform for content creators</h3>
-            <p>No name yet. Details will follow.</p>
+            <h3>Shoom</h3>
+            <p>A marketplace for creator campaigns on TikTok, Instagram, YouTube, X and Threads. Brands launch clipping, UGC and slideshow campaigns and pay per thousand views.</p>
+            <a class="more" href="https://makeshoom.com/" target="_blank" rel="noopener">makeshoom.com</a>
           </div>
         </article>
         <article class="product off reveal">
           <figure class="shot">
-            <img src="img/clipscrafter.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="ClipsCrafter landing page">
+            <picture><source srcset="img/clipscrafter.webp" type="image/webp"><img src="img/clipscrafter.jpg" width="960" height="600" loading="lazy" decoding="async" alt="ClipsCrafter landing page"></picture>
             <figcaption>Stopped</figcaption>
           </figure>
           <div class="product-body">
