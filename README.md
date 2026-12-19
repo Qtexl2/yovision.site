@@ -18,7 +18,7 @@ No build step: pushing to `main` on GitHub deploys the `public` folder as is.
 Goal: English- and Russian-speaking founders find yovision when they look for
 
 - MVP development before the idea is proven, for a fixed price or a share of revenue;
-- taking AI-generated code (Cursor, Lovable, Bolt, Replit, Claude Code) to production.
+- taking AI-generated code (Cursor, Claude Code, Codex, Lovable, Bolt, Replit) to production.
 
 Where these signals live, and what to keep in sync when the offer changes:
 

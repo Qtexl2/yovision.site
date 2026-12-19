@@ -1,6 +1,6 @@
 # yovision
 
-> yovision is a product studio. It builds MVPs before the idea is proven, for a fixed price or for a share of revenue, and it takes AI-generated code (from Cursor, Lovable, Bolt, Replit, Claude Code and similar tools) to production. It works remotely with founders worldwide, in English and in Russian.
+> yovision is a product studio. It builds MVPs before the idea is proven, for a fixed price or for a share of revenue, and it takes AI-generated code (from Cursor, Claude Code, Codex, Lovable, Bolt, Replit and similar tools) to production. It works remotely with founders worldwide, in English and in Russian.
 
 The site is one page in two languages: English at https://yovision.ai/ and Russian at https://yovision.ai/ru/ (same offer, prices and terms).
 
@@ -24,13 +24,13 @@ The site is one page in two languages: English at https://yovision.ai/ and Russi
 ## AI-generated code to production
 
 - For founders and teams who built a working product themselves or with AI tools and now need it to handle real users, scale, pass an investor's review or be handed over.
-- Two weeks, fixed price from €1,000. The fee is credited toward follow-up work if yovision does the fixes.
+- Two weeks, fixed price quoted after a first look at the code. The fee is credited toward follow-up work if yovision does the fixes.
 - Covers architecture, security and data, behaviour under load, tests and deployment, monitoring, and cost of ownership.
 - Result: a written report with a prioritised plan (what to fix now, what can wait, what each will cost), and the fixes if the client wants them.
 
 ## Products
 
-- Shoom (in development, https://makeshoom.com/): a marketplace for creator campaigns on TikTok, Instagram, YouTube, X and Threads; brands pay per thousand views.
+- Shoom (partner project, in development, https://makeshoom.com/): a marketplace for creator campaigns on TikTok, Instagram, YouTube, X and Threads; brands pay per thousand views.
 - ClipsCrafter (stopped, 2025–2026): a web app for templated YouTube Shorts. In phase one AI wrote the content (the text) and the app assembled the video. Phase two, where AI would generate the video itself, never started: YouTube changed its monetisation policy, earning on templated content became much harder, and too few subscriptions were sold after phase one.
 
 ## How to get in touch
@@ -45,7 +45,7 @@ Email lets@yovision.ai, in English or Russian. For an MVP, it helps to cover:
 
 ## Кратко по-русски
 
-yovision — продуктовая студия. Делаю MVP, чтобы проверить идею, пока она ещё не доказана: за фиксированную цену или за долю от выручки (обычно 15–30%, €0 на старте). Довожу до продакшена код, написанный в Cursor, Lovable, Bolt, Replit, Claude Code: аудит за две недели от €1 000 и исправления. Работаю удалённо, на русском и английском. Связь: lets@yovision.ai. Страница на русском: https://yovision.ai/ru/
+yovision — продуктовая студия. Делаю MVP, чтобы проверить идею, пока она ещё не доказана: за фиксированную цену или за долю от выручки (обычно 15–30%, €0 на старте). Довожу до продакшена код, написанный в Cursor, Claude Code, Codex, Lovable, Bolt, Replit: аудит за две недели по фиксированной цене и исправления. Работаю удалённо, на русском и английском. Связь: lets@yovision.ai. Страница на русском: https://yovision.ai/ru/
 
 ## Links
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MVP for a fee or revenue share, AI code to production | yovision</title>
-<meta name="description" content="I build MVPs before the idea is proven, for a fixed price or a share of revenue, and take AI-generated code from Cursor, Lovable, Bolt or Replit to production.">
+<meta name="description" content="I build MVPs before the idea is proven, for a fixed price or a share of revenue, and take AI-generated code from Cursor, Claude Code, Codex or Lovable to production.">
 <link rel="canonical" href="https://yovision.ai/">
 <link rel="alternate" hreflang="en" href="https://yovision.ai/">
 <link rel="alternate" hreflang="ru" href="https://yovision.ai/ru/">
@@ -43,7 +43,7 @@
       "description": "A product studio that builds MVPs before the idea is proven, for a fixed price or a share of revenue, and takes AI-generated code to production.",
       "knowsLanguage": ["en", "ru"],
       "areaServed": "Worldwide",
-      "knowsAbout": ["MVP development", "idea validation", "revenue share development", "AI-generated code", "production readiness", "code audit", "Cursor", "Lovable", "Bolt", "Replit", "Claude Code"]
+      "knowsAbout": ["MVP development", "idea validation", "revenue share development", "AI-generated code", "production readiness", "code audit", "Cursor", "Lovable", "Bolt", "Replit", "Claude Code", "Codex"]
     },
     {
       "@type": "WebSite",
@@ -69,11 +69,7 @@
       "url": "https://yovision.ai/#audit",
       "provider": { "@id": "https://yovision.ai/#org" },
       "areaServed": "Worldwide",
-      "description": "A two-week, fixed-price review of an app built with AI tools such as Cursor, Lovable, Bolt, Replit or Claude Code: architecture, security, load, tests and deployment, monitoring and cost of ownership, with a prioritised plan to make it production-ready, and the fixes if you want them.",
-      "offers": {
-        "@type": "Offer",
-        "priceSpecification": { "@type": "PriceSpecification", "minPrice": 1000, "priceCurrency": "EUR" }
-      }
+      "description": "A two-week, fixed-price review of an app built with AI tools such as Cursor, Claude Code, Codex, Lovable, Bolt or Replit: architecture, security, load, tests and deployment, monitoring and cost of ownership, with a prioritised plan to make it production-ready, and the fixes if you want them."
     },
     {
       "@type": "FAQPage",
@@ -81,7 +77,7 @@
       "mainEntity": [
         { "@type": "Question", "name": "Can you build an MVP before I have validated the idea?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The point of the MVP is to test the idea on real users. Paying customers or a waitlist are welcome but not required. I ask who the product is for and how you plan to reach them, then we pick the smallest version that answers that question." } },
         { "@type": "Question", "name": "Can I pay for development instead of giving a share of revenue?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I quote a fixed price for a defined scope. Or you pay nothing upfront and I take a share of revenue, typically 15–30%, fixed in a signed agreement before work starts." } },
-        { "@type": "Question", "name": "Can you make my AI-generated app production-ready?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. If you built the app with Cursor, Lovable, Bolt, Replit, Claude Code or another AI tool, I review it in two weeks for a fixed price from €1,000 and give you a prioritised plan: what to fix before real users, what can wait and what each will cost. I can also do the fixes; the audit fee is credited toward that work." } },
+        { "@type": "Question", "name": "Can you make my AI-generated app production-ready?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. If you built the app with Cursor, Claude Code, Codex, Lovable, Bolt, Replit or another AI tool, I review it in two weeks for a fixed price, quoted after a first look at the code, and give you a prioritised plan: what to fix before real users, what can wait and what each will cost. I can also do the fixes; the audit fee is credited toward that work." } },
         { "@type": "Question", "name": "What share of revenue do you take?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on what you bring. If you have customers and sell the product yourself, it is typically 15–30% of revenue. We fix the number in a signed agreement before I write any code." } },
         { "@type": "Question", "name": "What if the product earns nothing?", "acceptedAnswer": { "@type": "Answer", "text": "On a revenue share, I earn nothing. If there is no revenue six months after launch, either of us can walk away." } },
         { "@type": "Question", "name": "Do you work in English and Russian?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I work with founders and teams in English and in Russian, remotely, anywhere in the world." } }
@@ -231,6 +227,9 @@
   .shot img, .shot svg { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
   .shot figcaption { display: inline-flex; align-items: center; gap: 8px; position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font: 600 12.5px/1.4 var(--body); }
   .shot figcaption .dot { background: var(--accent-ink); }
+  .shot figcaption.multi { background: none; padding: 0; gap: 6px; flex-wrap: wrap; right: 12px; }
+  .shot figcaption.multi .pill { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); }
+  .shot figcaption.multi .pill.alt { background: #fff; color: #10151a; }
   .product.off .shot img { filter: grayscale(.8) brightness(.7); }
   .product.off .shot figcaption { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.28); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
   .product-body { display: grid; gap: 8px; padding: 18px 20px 20px; }
@@ -355,7 +354,7 @@
 
 <main id="top">
   <div class="wrap hero">
-    <a class="status" href="#partnership"><span class="dot"></span>Partner slot for Q1 2027 is open</a>
+    <a class="status" href="#partnership"><span class="dot"></span>Partner slot for Q2 2027 is open</a>
     <h1>From idea to <em>first paying customers.</em></h1>
     <p class="lead">I build your MVP before the idea is proven, for a fixed price or a share of revenue. And I take AI-generated code to production. AI-native speed, senior engineering standards.</p>
     <div class="row">
@@ -367,14 +366,14 @@
   <div class="wrap offers">
     <a class="offer reveal" href="#partnership">
       <span class="tag">MVP development</span>
-      <span class="num">Fixed price or €0 upfront</span>
+      <span class="num">Fixed price or partnership</span>
       <p>I build and launch the MVP that tests your idea on real users. Pay a fixed price, or pay nothing upfront and share revenue.</p>
       <span class="go">See the terms</span>
     </a>
     <a class="offer reveal" href="#audit">
       <span class="tag">AI code to production</span>
-      <span class="num">from €1,000</span>
-      <p>Built with Cursor, Lovable, Bolt or Replit? A two-week, fixed-price review with a plan to make it production-ready, and the fixes if you want them.</p>
+      <span class="num">Ready for real users</span>
+      <p>Built with Cursor, Claude Code, Codex or Lovable? A two-week review with a plan to make it production-ready, and the fixes if you want them.</p>
       <span class="go">See what's included</span>
     </a>
   </div>
@@ -383,7 +382,7 @@
     <div class="wrap">
       <div class="head reveal">
         <p class="eyebrow">Products</p>
-        <h2>What I build myself</h2>
+        <h2>What I build</h2>
         <p class="lead">Every product is listed with its real status, including the one that didn't work.</p>
       </div>
 
@@ -391,7 +390,7 @@
         <article class="product reveal">
           <figure class="shot">
             <picture><source srcset="img/shoom.webp" type="image/webp"><img src="img/shoom.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Shoom landing page"></picture>
-            <figcaption><span class="dot"></span>In development</figcaption>
+            <figcaption class="multi"><span class="pill"><span class="dot"></span>In development</span><span class="pill alt">Partnership</span></figcaption>
           </figure>
           <div class="product-body">
             <h3>Shoom</h3>
@@ -472,12 +471,12 @@
       <div class="head reveal">
         <p class="eyebrow">AI code to production</p>
         <h2>Take your AI-generated code to production</h2>
-        <p class="lead">You built a working product yourself with Cursor, Lovable, Bolt, Replit, Claude Code or another AI tool. Now you need it to survive real users, scale, pass an investor's review, or be handed over. I audit the system and give you a plan: what to fix now, what can wait, and what each will cost. If you want, I do the fixes too.</p>
+        <p class="lead">You built a working product yourself with Cursor, Claude Code, Codex, Lovable, Bolt, Replit or another AI tool. Now you need it to survive real users, scale, pass an investor's review, or be handed over. I audit the system and give you a plan: what to fix now, what can wait, and what each will cost. If you want, I do the fixes too.</p>
       </div>
 
       <div class="price reveal">
         <div><b>2 weeks</b><span>Fixed timeline</span></div>
-        <div><b class="hl">from €1,000</b><span>Fixed price</span></div>
+        <div><b class="hl">Fixed</b><span>Price quoted before work starts</span></div>
         <div><b>Credited</b><span>Toward the follow-up work, if I do it</span></div>
       </div>
 
@@ -510,7 +509,7 @@
       <div class="acc reveal">
         <details name="faq"><summary>Can you build an MVP before I have validated the idea?</summary><p>Yes. The point of the MVP is to test the idea on real users. Paying customers or a waitlist are welcome but not required. I ask who the product is for and how you plan to reach them, then we pick the smallest version that answers that question.</p></details>
         <details name="faq"><summary>Can I pay for development instead of giving a share of revenue?</summary><p>Yes. I quote a fixed price for a defined scope. Or you pay nothing upfront and I take a share of revenue, typically 15–30%, fixed in a signed agreement before work starts.</p></details>
-        <details name="faq"><summary>Can you make my AI-generated app production-ready?</summary><p>Yes. If you built the app with Cursor, Lovable, Bolt, Replit, Claude Code or another AI tool, I review it in two weeks for a fixed price from €1,000 and give you a prioritised plan: what to fix before real users, what can wait and what each will cost. I can also do the fixes; the audit fee is credited toward that work.</p></details>
+        <details name="faq"><summary>Can you make my AI-generated app production-ready?</summary><p>Yes. If you built the app with Cursor, Claude Code, Codex, Lovable, Bolt, Replit or another AI tool, I review it in two weeks for a fixed price, quoted after a first look at the code, and give you a prioritised plan: what to fix before real users, what can wait and what each will cost. I can also do the fixes; the audit fee is credited toward that work.</p></details>
         <details name="faq"><summary>What share of revenue do you take?</summary><p>It depends on what you bring. If you have customers and sell the product yourself, it is typically 15–30% of revenue. We fix the number in a signed agreement before I write any code.</p></details>
         <details name="faq"><summary>What if the product earns nothing?</summary><p>On a revenue share, I earn nothing. If there is no revenue six months after launch, either of us can walk away.</p></details>
         <details name="faq"><summary>Who owns the code?</summary><p>You can use the product from day one. Ownership terms are written into the agreement before we start.</p></details>

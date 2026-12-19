@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MVP за деньги или за долю, ИИ-код в продакшен | yovision</title>
-<meta name="description" content="Делаю MVP, чтобы проверить идею: за фиксированную цену или за долю от выручки. Довожу до продакшена код, написанный в Cursor, Lovable, Bolt или Replit.">
+<meta name="description" content="Делаю MVP, чтобы проверить идею: за фиксированную цену или за долю от выручки. Довожу до продакшена код, написанный в Cursor, Claude Code, Codex или Lovable.">
 <link rel="canonical" href="https://yovision.ai/ru/">
 <link rel="alternate" hreflang="en" href="https://yovision.ai/">
 <link rel="alternate" hreflang="ru" href="https://yovision.ai/ru/">
@@ -57,7 +57,8 @@
         "Lovable",
         "Bolt",
         "Replit",
-        "Claude Code"
+        "Claude Code",
+        "Codex"
       ]
     },
     {
@@ -90,15 +91,7 @@
         "@id": "https://yovision.ai/#org"
       },
       "areaServed": "Worldwide",
-      "description": "Двухнедельный аудит по фиксированной цене для приложения, собранного в Cursor, Lovable, Bolt, Replit, Claude Code или другом ИИ-инструменте: архитектура, безопасность, нагрузка, тесты и деплой, мониторинг, стоимость владения. На выходе план с приоритетами, как подготовить продукт к продакшену, и исправления, если нужно.",
-      "offers": {
-        "@type": "Offer",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 1000,
-          "priceCurrency": "EUR"
-        }
-      }
+      "description": "Двухнедельный аудит по фиксированной цене для приложения, собранного в Cursor, Claude Code, Codex, Lovable, Bolt, Replit или другом ИИ-инструменте: архитектура, безопасность, нагрузка, тесты и деплой, мониторинг, стоимость владения. На выходе план с приоритетами, как подготовить продукт к продакшену, и исправления, если нужно."
     },
     {
       "@type": "FAQPage",
@@ -125,7 +118,7 @@
           "name": "Доведёте до продакшена приложение, написанное ИИ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Да. Если вы собрали приложение в Cursor, Lovable, Bolt, Replit, Claude Code или другом ИИ-инструменте, я проверю его за две недели по фиксированной цене от €1 000 и дам план с приоритетами: что исправить до прихода реальных пользователей, что может подождать и сколько стоит каждый пункт. Исправления тоже могу сделать, стоимость аудита засчитывается в эту работу."
+            "text": "Да. Если вы собрали приложение в Cursor, Claude Code, Codex, Lovable, Bolt, Replit или другом ИИ-инструменте, я проверю его за две недели по фиксированной цене, которую называю после первого взгляда на код, и дам план с приоритетами: что исправить до прихода реальных пользователей, что может подождать и сколько стоит каждый пункт. Исправления тоже могу сделать, стоимость аудита засчитывается в эту работу."
           }
         },
         {
@@ -306,6 +299,9 @@
   .shot img, .shot svg { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
   .shot figcaption { display: inline-flex; align-items: center; gap: 8px; position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font: 600 12.5px/1.4 var(--body); }
   .shot figcaption .dot { background: var(--accent-ink); }
+  .shot figcaption.multi { background: none; padding: 0; gap: 6px; flex-wrap: wrap; right: 12px; }
+  .shot figcaption.multi .pill { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); }
+  .shot figcaption.multi .pill.alt { background: #fff; color: #10151a; }
   .product.off .shot img { filter: grayscale(.8) brightness(.7); }
   .product.off .shot figcaption { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.28); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
   .product-body { display: grid; gap: 8px; padding: 18px 20px 20px; }
@@ -430,7 +426,7 @@
 
 <main id="top">
   <div class="wrap hero">
-    <a class="status" href="#partnership"><span class="dot"></span>Открыт слот на I квартал 2027</a>
+    <a class="status" href="#partnership"><span class="dot"></span>Открыт слот на II квартал 2027</a>
     <h1>От идеи до <em>первых платящих клиентов.</em></h1>
     <p class="lead">Делаю MVP, чтобы проверить идею, пока она ещё не доказана: за фиксированную цену или за долю от выручки. И довожу до продакшена код, написанный ИИ. Скорость ИИ, инженерные стандарты senior-уровня.</p>
     <div class="row">
@@ -442,14 +438,14 @@
   <div class="wrap offers">
     <a class="offer reveal" href="#partnership">
       <span class="tag">Разработка MVP</span>
-      <span class="num">Фикс или €0 на старте</span>
+      <span class="num">Фикс или партнёрство</span>
       <p>Делаю и запускаю MVP, который проверит идею на живых пользователях. Платите фиксированную сумму или ничего на старте, а дальше делимся выручкой.</p>
       <span class="go">Условия</span>
     </a>
     <a class="offer reveal" href="#audit">
       <span class="tag">ИИ-код в продакшен</span>
-      <span class="num">от €1 000</span>
-      <p>Собрали продукт в Cursor, Lovable, Bolt или Replit? Двухнедельный аудит по фиксированной цене, план, как подготовить его к продакшену, и исправления, если нужно.</p>
+      <span class="num">Готов к реальным пользователям</span>
+      <p>Собрали продукт в Cursor, Claude Code, Codex или Lovable? Двухнедельный аудит, план, как подготовить его к продакшену, и исправления, если нужно.</p>
       <span class="go">Что входит</span>
     </a>
   </div>
@@ -458,7 +454,7 @@
     <div class="wrap">
       <div class="head reveal">
         <p class="eyebrow">Продукты</p>
-        <h2>Что я делаю сам</h2>
+        <h2>Что я делаю</h2>
         <p class="lead">Каждый продукт с реальным статусом, включая тот, что не взлетел.</p>
       </div>
 
@@ -466,7 +462,7 @@
         <article class="product reveal">
           <figure class="shot">
             <picture><source srcset="/img/shoom.webp" type="image/webp"><img src="/img/shoom.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Лендинг Shoom"></picture>
-            <figcaption><span class="dot"></span>В разработке</figcaption>
+            <figcaption class="multi"><span class="pill"><span class="dot"></span>В разработке</span><span class="pill alt">Партнёрский проект</span></figcaption>
           </figure>
           <div class="product-body">
             <h3>Shoom</h3>
@@ -547,12 +543,12 @@
       <div class="head reveal">
         <p class="eyebrow">ИИ-код в продакшен</p>
         <h2>Доведу код, написанный ИИ, до продакшена</h2>
-        <p class="lead">Вы сами собрали работающий продукт в Cursor, Lovable, Bolt, Replit, Claude Code или другом ИИ-инструменте. Теперь ему нужно выдержать реальных пользователей, расти, пройти проверку инвестора или перейти к другой команде. Я провожу аудит и даю план: что чинить сейчас, что подождёт и сколько стоит каждый пункт. Если нужно, исправляю сам.</p>
+        <p class="lead">Вы сами собрали работающий продукт в Cursor, Claude Code, Codex, Lovable, Bolt, Replit или другом ИИ-инструменте. Теперь ему нужно выдержать реальных пользователей, расти, пройти проверку инвестора или перейти к другой команде. Я провожу аудит и даю план: что чинить сейчас, что подождёт и сколько стоит каждый пункт. Если нужно, исправляю сам.</p>
       </div>
 
       <div class="price reveal">
         <div><b>2 недели</b><span>Фиксированный срок</span></div>
-        <div><b class="hl">от €1 000</b><span>Фиксированная цена</span></div>
+        <div><b class="hl">Фикс</b><span>Цену называю до начала работ</span></div>
         <div><b>Засчитывается</b><span>В стоимость доработок, если их делаю я</span></div>
       </div>
 
@@ -585,7 +581,7 @@
       <div class="acc reveal">
         <details name="faq"><summary>Можно сделать MVP, если идея ещё не проверена?</summary><p>Да. MVP для того и нужен, чтобы проверить идею на живых пользователях. Платящие клиенты или лист ожидания приветствуются, но не обязательны. Я спрошу, для кого продукт и как вы планируете до этих людей дойти, а потом выберем самую маленькую версию, которая ответит на этот вопрос.</p></details>
         <details name="faq"><summary>Можно заплатить за разработку вместо доли?</summary><p>Да. Называю фиксированную цену за согласованный объём работ. Или вы ничего не платите на старте, а я получаю долю от выручки, обычно 15–30%. Её фиксируем в договоре до начала работ.</p></details>
-        <details name="faq"><summary>Доведёте до продакшена приложение, написанное ИИ?</summary><p>Да. Если вы собрали приложение в Cursor, Lovable, Bolt, Replit, Claude Code или другом ИИ-инструменте, я проверю его за две недели по фиксированной цене от €1 000 и дам план с приоритетами: что исправить до прихода реальных пользователей, что может подождать и сколько стоит каждый пункт. Исправления тоже могу сделать, стоимость аудита засчитывается в эту работу.</p></details>
+        <details name="faq"><summary>Доведёте до продакшена приложение, написанное ИИ?</summary><p>Да. Если вы собрали приложение в Cursor, Claude Code, Codex, Lovable, Bolt, Replit или другом ИИ-инструменте, я проверю его за две недели по фиксированной цене, которую называю после первого взгляда на код, и дам план с приоритетами: что исправить до прихода реальных пользователей, что может подождать и сколько стоит каждый пункт. Исправления тоже могу сделать, стоимость аудита засчитывается в эту работу.</p></details>
         <details name="faq"><summary>Какую долю от выручки вы берёте?</summary><p>Зависит от того, что вы приносите в проект. Если у вас есть клиенты и вы продаёте сами, обычно 15–30% от выручки. Цифру фиксируем в подписанном договоре до того, как я напишу первую строку кода.</p></details>
         <details name="faq"><summary>А если продукт ничего не заработает?</summary><p>При работе за долю я тоже ничего не заработаю. Если через шесть месяцев после запуска выручки нет, любой из нас может выйти из проекта.</p></details>
         <details name="faq"><summary>Кому принадлежит код?</summary><p>Пользоваться продуктом вы можете с первого дня. Права на код прописываем в договоре до начала работ.</p></details>
