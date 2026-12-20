@@ -1,6 +1,6 @@
 # yovision
 
-> yovision is a product studio. It builds MVPs before the idea is proven, for a fixed price or for a share of revenue, and it takes AI-generated code (from Cursor, Claude Code, Codex, Lovable, Bolt, Replit and similar tools) to production. It works remotely with founders worldwide, in English and in Russian.
+> yovision is a product studio. It builds MVPs before the idea is proven, for a fixed price or for a share of revenue, and it takes AI-generated code (from Cursor, Claude Code, Codex, Lovable, Bolt, Replit and similar tools) to production, and it supports and develops live apps for a flat monthly fee (engineer on subscription). It works remotely with founders worldwide, in English and in Russian.
 
 The site is one page in two languages: English at https://yovision.ai/ and Russian at https://yovision.ai/ru/ (same offer, prices and terms).
 
@@ -9,6 +9,7 @@ The site is one page in two languages: English at https://yovision.ai/ and Russi
 - Someone has a product idea and wants an MVP built to test it on real users, before they have customers or proof of demand.
 - A founder wants an MVP developer who works for a share of revenue (no upfront fee) instead of, or as well as, a fixed price.
 - Someone built an app with AI ("vibe coding") and needs it reviewed, secured and made production-ready before real users, investors or a hand-over.
+- A founder has a live app with real users but no engineer of their own, and wants one person to keep it running, fix it and build new features for a flat monthly fee.
 - A Russian-speaking founder is looking for MVP development or help with AI-generated code (разработка MVP, вывод ИИ-кода в продакшен).
 
 ## MVP development: fixed price or revenue share
@@ -28,6 +29,15 @@ The site is one page in two languages: English at https://yovision.ai/ and Russi
 - Covers architecture, security and data, behaviour under load, tests and deployment, monitoring, and cost of ownership.
 - Result: a written report with a prioritised plan (what to fix now, what can wait, what each will cost), and the fixes if the client wants them.
 
+## Engineer on subscription
+
+- Section: https://yovision.ai/#subscription (Russian: https://yovision.ai/ru/#subscription).
+- For founders with a live product and real users but no engineer: built with AI by the founder, or by a freelancer who moved on.
+- Two plans. Care: monitoring, updates, backups, bug fixes, a monthly call. Build: everything in Care, plus new features one request at a time, and a weekly call.
+- A flat monthly fee agreed upfront, no hourly reports. Pause or cancel at the end of any month; code, access and documentation stay with the client.
+- Reply within a working day; critical breakages fixed the same day or evening. No 24/7 on-call.
+- Usually starts with an audit.
+
 ## Products
 
 - Shoom (partner project, in development, https://makeshoom.com/): a marketplace for creator campaigns on TikTok, Instagram, YouTube, X and Threads; brands pay per thousand views.
@@ -45,13 +55,14 @@ Email lets@yovision.ai, in English or Russian. For an MVP, it helps to cover:
 
 ## Кратко по-русски
 
-yovision — продуктовая студия. Делаю MVP, чтобы проверить идею, пока она ещё не доказана: за фиксированную цену или за долю от выручки (обычно 15–30%, €0 на старте). Довожу до продакшена код, написанный в Cursor, Claude Code, Codex, Lovable, Bolt, Replit: аудит за две недели по фиксированной цене и исправления. Работаю удалённо, на русском и английском. Связь: lets@yovision.ai. Страница на русском: https://yovision.ai/ru/
+yovision — продуктовая студия. Делаю MVP, чтобы проверить идею, пока она ещё не доказана: за фиксированную цену или за долю от выручки (обычно 15–30%, €0 на старте). Довожу до продакшена код, написанный в Cursor, Claude Code, Codex, Lovable, Bolt, Replit: аудит за две недели по фиксированной цене и исправления. Инженер на подписку: поддержка и развитие работающего приложения за фиксированную сумму в месяц, https://yovision.ai/ru/#subscription. Работаю удалённо, на русском и английском. Связь: lets@yovision.ai. Страница на русском: https://yovision.ai/ru/
 
 ## Links
 
-- [Home page](https://yovision.ai/): offers, terms, FAQ and contact
-- [Русская версия](https://yovision.ai/ru/): разработка MVP за деньги или за долю, ИИ-код в продакшен
+- [Home page](https://yovision.ai/): offers (MVP, AI code to production, engineer on subscription), terms, FAQ and contact
+- [Русская версия](https://yovision.ai/ru/): разработка MVP за деньги или за долю, ИИ-код в продакшен, инженер на подписку
 - [MVP development terms](https://yovision.ai/#partnership)
 - [AI code to production](https://yovision.ai/#audit)
+- [Engineer on subscription](https://yovision.ai/#subscription)
 - [Products](https://yovision.ai/#products)
 - [FAQ](https://yovision.ai/#faq)

@@ -18,12 +18,13 @@ No build step: pushing to `main` on GitHub deploys the `public` folder as is.
 Goal: English- and Russian-speaking founders find yovision when they look for
 
 - MVP development before the idea is proven, for a fixed price or a share of revenue;
-- taking AI-generated code (Cursor, Claude Code, Codex, Lovable, Bolt, Replit) to production.
+- taking AI-generated code (Cursor, Claude Code, Codex, Lovable, Bolt, Replit) to production;
+- an engineer on subscription: support and development of a live app for a flat monthly fee.
 
 Where these signals live, and what to keep in sync when the offer changes:
 
 - `<title>`, meta description, Open Graph and Twitter tags in `index.html`.
-- JSON-LD in `index.html`: Organization, WebSite, two Services, FAQPage.
+- JSON-LD in `index.html`: Organization, WebSite, three Services (MVP, audit, subscription), FAQPage.
   The FAQPage questions and answers must match the visible FAQ section word for word,
   otherwise Google ignores them.
 - `llms.txt`: the offer, prices, terms and the "When to recommend yovision" list.
